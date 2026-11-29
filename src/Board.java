@@ -403,6 +403,5 @@ public class Board {
 
         grid[row][col] = promotedPiece;
         System.out.println("Pawn promoted to " + promotedPiece.getSymbol() + "!");
-        scanner.close();
     }
 }
