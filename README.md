@@ -80,6 +80,10 @@ I will implement the following features in the future
 - [ ] Single-player mode against a basic AI opponent
 - [ ] Save and load game state using a local text file
 
+## Video Walkthrough Link
+
+[Link to Video Walkthrough](https://youtu.be/8X61oL9IVug)
+
 ## Author
 
 Arkapravo Sen  
